@@ -29,8 +29,8 @@ class PublicKey:
         """
         used for privacy and sending messages in a secure way. Can only be decrypted using the corresponding private key.
         """
-        # we need some BLOCKS up in dis bich
-        # let's BLOCK dis shit UP
+        # we need some BLOCKS up in here
+        # let's BLOCK things up
         message_blocks = []
         for i in range(0, len(message), INPUT_MESSAGE_BLOCK_SIZE):
             message_blocks.append(message[i : i + INPUT_MESSAGE_BLOCK_SIZE])

@@ -14,8 +14,6 @@ This program utilizes the RSA encryption algorithm to encrypt and decrypt messag
 public_key_dictionary = {}
 private_key_dictionary = {}
 
-mistake_counter = 0
-
 print("""
 Before we start, how do you plan on dealing with inputs?
 There are 2 methods here
@@ -319,20 +317,5 @@ please enter one of them: """).lower()
 
 
     else:
-        mistake_counter += 1
-
-        if mistake_counter == 1:
-            print("Invalid input, try entering the number/letter next to your desired command")
-        elif mistake_counter == 2:
-            print("Invalid input again. Don't worry, happens to the best of us")
-        elif mistake_counter == 3:
-            print("... This is getting kinda ridiculous. All you have to do is write ONE CHARACTER out of the given options. What's so hard in that?")
-        elif mistake_counter == 4:
-            print("Are you doing this on purpose? cause if not, then I have some serious concerns. And if so, then please stop, you're just wasting both of our time")
-        elif mistake_counter == 5:
-            print("You should FUCKING KYS as soon as possible. The world has a serious YOU problem and the best thing you can do to help is not exist in it.")
-            print("Fucking IDIOT")
-            break
+        print("Invalid input. Enter the number or letter next to the command you want.")
         continue
-
-    mistake_counter = 0
